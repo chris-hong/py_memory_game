@@ -205,6 +205,7 @@ Item {
                         }
 
                         Button {
+                            hoverEnabled: false
                             text: "+ ADD IMAGES"
                             Layout.fillWidth: true
 
@@ -358,6 +359,7 @@ Item {
                             }
 
                             Button {
+                                hoverEnabled: false
                                 text: "ADD"
 
                                 background: Rectangle {
@@ -625,6 +627,7 @@ Item {
             spacing: 12
 
             Button {
+                hoverEnabled: false
                 text: "BACK"
                 Layout.fillWidth: true
                 Layout.preferredHeight: 52
@@ -648,6 +651,7 @@ Item {
             }
 
             Button {
+                hoverEnabled: false
                 text: "NEXT"
                 Layout.fillWidth: true
                 Layout.preferredHeight: 52

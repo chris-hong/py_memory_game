@@ -213,6 +213,7 @@ Item {
             }
 
             Button {
+                hoverEnabled: false
                 Layout.fillWidth: true
                 text: "닫기"
                 onClicked: emojiPopup.close()
@@ -307,6 +308,7 @@ Item {
             }
 
             Button {
+                hoverEnabled: false
                 Layout.fillWidth: true
                 text: "닫기"
                 onClicked: colorPopup.close()
@@ -460,6 +462,7 @@ Item {
                                     text: teamName
                                     color: ivory
                                     font.pixelSize: 17
+                                    horizontalAlignment: TextInput.AlignHCenter
                                     selectByMouse: true
 
                                     background: Rectangle {
@@ -495,6 +498,7 @@ Item {
                                 }
 
                                 Button {
+                                    hoverEnabled: false
                                     text: "×"
                                     Layout.preferredWidth: 34
                                     Layout.preferredHeight: 34
@@ -528,6 +532,7 @@ Item {
 
                     // 팀 추가
                     Button {
+                        hoverEnabled: false
                         Layout.fillWidth: true
                         Layout.preferredHeight: 48
                         enabled: teamModel.count < root.maxTeams
@@ -837,6 +842,7 @@ Item {
             Layout.preferredHeight: 65
 
             Button {
+                hoverEnabled: false
                 text: "← BACK"
                 Layout.preferredWidth: 180
                 Layout.preferredHeight: 55
@@ -865,6 +871,7 @@ Item {
             }
 
             Button {
+                hoverEnabled: false
                 text: "GAME START  ▶"
                 Layout.preferredWidth: 230
                 Layout.preferredHeight: 58

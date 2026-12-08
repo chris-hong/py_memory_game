@@ -352,11 +352,14 @@ Item {
 
             Label {
                 anchors.left: parent.left
+                anchors.right: parent.horizontalCenter
+                anchors.rightMargin: 205
                 anchors.verticalCenter: parent.verticalCenter
                 text: "✦  Memory Game - Discipleship School"
                 color: root.ivory
                 font.pixelSize: root.gridSize >= 8 ? 19 : 23
                 font.bold: true
+                elide: Text.ElideRight
             }
 
             Rectangle {
@@ -424,12 +427,16 @@ Item {
             }
 
             Label {
+                anchors.left: parent.horizontalCenter
+                anchors.leftMargin: 205
                 anchors.right: parent.right
                 anchors.verticalCenter: parent.verticalCenter
                 text: "✝  DISCIPLESHIP SCHOOL"
                 color: root.gold
                 font.pixelSize: root.gridSize >= 8 ? 11 : 13
                 font.bold: true
+                horizontalAlignment: Text.AlignRight
+                elide: Text.ElideLeft
             }
         }
 
@@ -893,6 +900,7 @@ Item {
             Layout.preferredHeight: root.gridSize >= 8 ? 34 : 48
 
             Button {
+                hoverEnabled: false
                 anchors.left: parent.left
                 anchors.verticalCenter: parent.verticalCenter
                 height: root.gridSize >= 8 ? 32 : implicitHeight
@@ -918,6 +926,7 @@ Item {
             }
 
             Button {
+                hoverEnabled: false
                 anchors.right: parent.right
                 anchors.verticalCenter: parent.verticalCenter
                 width: root.gridSize >= 8 ? 34 : 48
@@ -1050,6 +1059,7 @@ Item {
         }
 
         Button {
+            hoverEnabled: false
             anchors.left: parent.left
             anchors.bottom: parent.bottom
             anchors.leftMargin: 24
